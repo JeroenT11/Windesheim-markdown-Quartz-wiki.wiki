@@ -4,6 +4,8 @@
 
 # Maken van content op quartz
 
+[Introductie](test)
+
 ### Markdown
 
 - [markdown](test)
