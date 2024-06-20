@@ -1,11 +1,11 @@
 # Leertaken
 
-[Regels voor bijdragen]()
+- [Regels voor bijdragen]()
+- [Home](Home)
 
 # Content maken voor quartz
 
-- [Home](Home)
-- [Introductie](Quartz_Introductie)
+[Introductie](Quartz_Introductie)
 
 ### Markdown
 
