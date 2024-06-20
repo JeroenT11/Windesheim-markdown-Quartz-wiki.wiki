@@ -1,7 +1,7 @@
 # Leertaken
 
 [Regels voor bijdragen]()
-
+%%nieuwe paginas kunnen toegevoegd worden met links, de bestandsnamen moet met strepen ipv spaties: [naam met spaties](bestandnaam-met-streepjes-ipv-spaties)%%
 # Content maken voor quartz
 
 [Introductie](Quartz_Introductie)
