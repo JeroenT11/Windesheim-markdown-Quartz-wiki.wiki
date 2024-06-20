@@ -10,7 +10,7 @@
 
 - [Tekst-effecten](Markdown_Tekst-effecten)
 - [Links](Markdown_Links)
-- [Lijsten]("Markdown Lijsten")
+- [Lijsten](Markdown_Lijsten)
 - [Comments](Markdown_Comments)
 - [Frontmatter](Markdown_Frontmatter)
 - [Tabellen](Markdown_Tabellen)
