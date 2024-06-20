@@ -2,7 +2,7 @@
 
 [Regels voor bijdragen](test)
 
-# Maken van content
+# Maken van content op quartz
 
 ### Markdown
 
