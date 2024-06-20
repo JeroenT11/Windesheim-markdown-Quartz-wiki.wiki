@@ -1,24 +1,24 @@
 # Leertaken
 
-[Regels voor bijdragen](test)
+[Regels voor bijdragen]()
 
 # Maken van content op quartz
 
-[Introductie](test)
+[Introductie]()
 
 ### Markdown
 
-- [Markdown](test)
-- [Links](test)
-- [Lijsten](test)
-- [etc](test)
+- [Markdown]()
+- [Links]()
+- [Lijsten]()
+- [etc]()
 
 ### LaTeX
 
-- [Formules](test)
-- [Codeblok](test)
-- [Matrixen](test)
-- [etc](test)
+- [Formules]()
+- [Codeblok]()
+- [Matrixen]()
+- [etc]()
 
 ### Mermaid
 
