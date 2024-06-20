@@ -1,6 +1,6 @@
 # Leertaken
 
-[te](test)
+[Regels voor bijdragen](test)
 
 # Maken van content
 
