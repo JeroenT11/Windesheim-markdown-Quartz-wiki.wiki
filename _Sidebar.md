@@ -11,11 +11,11 @@
 
 - [Tekst effecten](Markdown-Tekst-effecten)
 - [Links](Markdown-Links)
+- [Titels](Markdown-Titels)
+- [Frontmatter](Markdown-Frontmatter)
 - [Lijsten](Markdown-Lijsten)
 - [Comments](Markdown-Comments)
-- [Frontmatter](Markdown-Frontmatter)
 - [Tabellen](Markdown-Tabellen)
-- [Titels](Markdown-Titels)
 - [Codeblocks](Markdown-Codeblocks)
 - [Quotes & infoblokken](Markdown-Quotes-&-infoblokken)
 
