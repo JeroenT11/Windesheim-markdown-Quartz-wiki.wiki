@@ -8,23 +8,23 @@
 
 ### Markdown
 
-- [Tekst-effecten](Markdown_Tekst-effecten)
-- [Links](Markdown_Links)
-- [Lijsten](Markdown_Lijsten)
-- [Comments](Markdown_Comments)
-- [Frontmatter](Markdown_Frontmatter)
-- [Tabellen](Markdown_Tabellen)
-- [Titels](Markdown_Titels)
-- [Codeblocks](Markdown_Codeblocks)
-- [Quotes&infoblokken](Markdown_Quotes&infoblokken)
+- [Tekst effecten](Markdown-Tekst-effecten)
+- [Links](Markdown-Links)
+- [Lijsten](Markdown-Lijsten)
+- [Comments](Markdown-Comments)
+- [Frontmatter](Markdown-Frontmatter)
+- [Tabellen](Markdown-Tabellen)
+- [Titels](Markdown-Titels)
+- [Codeblocks](Markdown-Codeblocks)
+- [Quotes & infoblokken](Markdown-Quotes-&-infoblokken)
 
 ### LaTeX
 
 - [LaTeX](LaTeX)
-- [Effecten](LaTeX_Effecten)
-- [Symbolen](LaTeX_Symbolen)
-- [Uitdrukkingen](LaTeX_Uitdrukkingen)
-- [Matrixen](LaTeX_Matrixen)
+- [Effecten](LaTeX-Effecten)
+- [Symbolen](LaTeX-Symbolen)
+- [Uitdrukkingen](LaTeX-Uitdrukkingen)
+- [Matrixen](LaTeX-Matrixen)
 
 ### Mermaid
 
