@@ -4,7 +4,7 @@
 
 # Content maken voor quartz
 
-[Home](Home) \n
+[Home](Home) \
 [Introductie](Quartz_Introductie)
 
 ### Markdown
