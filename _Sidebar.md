@@ -4,24 +4,24 @@
 
 # Maken van content
 
-## Markdown
+### Markdown
 
 - [te](test)
 - [te](test)
 - [te](test)
 - [te](test)
 
-## LaTeX
+### LaTeX
 
 - [te](test)
 - [te](test)
 - [te](test)
 - [te](test)
 
-## Mermaid
+### Mermaid
 
 - wip
 
-## MathJax
+### MathJax
 
 - wip
