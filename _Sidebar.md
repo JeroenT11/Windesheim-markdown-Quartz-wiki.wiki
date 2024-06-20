@@ -8,16 +8,16 @@
 
 ### Markdown
 
-- [markdown](test)
-- [links](test)
-- [lijsten](test)
+- [Markdown](test)
+- [Links](test)
+- [Lijsten](test)
 - [etc](test)
 
 ### LaTeX
 
-- [formules](test)
-- [codeblok](test)
-- [matrixen](test)
+- [Formules](test)
+- [Codeblok](test)
+- [Matrixen](test)
 - [etc](test)
 
 ### Mermaid
