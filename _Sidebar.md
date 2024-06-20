@@ -2,7 +2,7 @@
 
 [Regels voor bijdragen]()
 
-# Maken van content voor quartz
+# Content maken voor quartz
 
 [Introductie]()
 
