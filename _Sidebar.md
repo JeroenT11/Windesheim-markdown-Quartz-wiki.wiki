@@ -15,8 +15,8 @@
 - [Frontmatter](Markdown/Frontmatter)
 - [Tabellen](Markdown/Tabellen)
 - [Titels](Markdown/Titels)
-- [Code blocks](Markdown/Code blocks)
-- [Quotes & infoblokken](Markdown/Quotes & infoblokken)
+- [Codeblocks](Markdown/Codeblocks)
+- [Quotes&infoblokken](Markdown/Quotes&infoblokken)
 
 ### LaTeX
 
