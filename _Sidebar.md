@@ -6,17 +6,17 @@
 
 ### Markdown
 
-- [te](test)
-- [te](test)
-- [te](test)
-- [te](test)
+- [markdown](test)
+- [links](test)
+- [lijsten](test)
+- [etc](test)
 
 ### LaTeX
 
-- [te](test)
-- [te](test)
-- [te](test)
-- [te](test)
+- [formules](test)
+- [codeblok](test)
+- [matrixen](test)
+- [etc](test)
 
 ### Mermaid
 
